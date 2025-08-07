@@ -1,0 +1,223 @@
+body {
+  background-image: url("aespa.jpeg");
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+
+}
+#dirty_work {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: 9999;
+  opacity: 1;
+  transition: opacity 2s linear;
+  pointer-events: none;
+}
+.header{
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+.header h1 {
+  display: inline-block;
+  margin-left: 150px;
+  border: 1px solid white;
+  padding: 1px 20px;
+
+  background-color: rgb(96, 37, 37);
+  font-family: Impact;
+} 
+.input {
+  display: flex;
+  flex-direction: row;
+  width: fit-content;
+  background-color: rgb(142, 0, 0);
+  justify-content: left;
+  margin-left: 600px;
+  border-radius: 10px;
+  gap: 50px;
+}
+
+.value {
+  background-color: transparent;
+  border: none;
+  padding: 15px;
+  color: white;
+  display: flex;
+  position: relative;
+  gap: 5px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.value:not(:active):hover {
+  background-color: #202020;
+}
+
+.value:active {
+  background-color: #272728;
+  outline: none;
+}
+
+.value:focus::before,
+.value:active::before {
+  opacity: 1;
+}
+
+
+.rogo {
+  position: relative;
+  width: 100%;
+  height: 800px;
+  overflow: hidden;
+}
+
+.rogo .slider {
+  position: absolute;
+  width: 100%;
+  height: 800px;
+  object-fit: cover;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 2s ease;
+  z-index: 0;
+}
+
+.rogo .slider.show {
+  opacity: 1;
+  z-index: 1;
+}
+
+#second {
+  display: flex;
+  align-items: stretch;
+}
+
+.line hr {
+  width: 3px;
+  height: 100%;
+  background-color: rgb(177, 177, 177);
+  border: none;
+  margin: 0 160px;
+}
+
+#second table {
+  margin: 0 auto;
+  width: 50%;
+  height: 100%;
+  background-color: brown;
+}
+
+#second img {
+  width: 25%;
+  height: 30%;
+  border-radius: 35%;
+  margin-left: 20px;
+}
+
+.name td {
+  text-align: center;
+}
+
+.aeri,
+.karina,
+.winter,
+.ningning {
+  display: block;
+  height: 350px;
+  width: 250px;
+  /* 適切な横幅を指定 */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: background-image 0.3s ease;
+}
+
+.aeri {
+  background-image: url(IMG_5921.JPG);
+}
+
+.aeri:hover {
+  background-image: url(IMG_5922.JPG);
+}
+
+.karina {
+  background-image: url(IMG_5923.JPG);
+}
+
+.karina:hover {
+  background-image: url(IMG_5924.JPG);
+}
+
+.winter {
+  background-image: url(IMG_5917.JPG);
+}
+
+.winter:hover {
+  background-image: url(IMG_5918.JPG);
+}
+
+.ningning {
+  background-image: url(IMG_5921.JPG);
+}
+
+.ningning:hover {
+  background-image: url(IMG_5920.JPG);
+}
+
+.third {
+  display: flex;
+}
+
+
+@keyframes scroll-img {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.imgwrap {
+  display: flex;
+  overflow: hidden;
+}
+
+.imglist {
+  display: flex;
+  list-style: none;
+  padding: 0
+}
+
+.imglist-left {
+  animation: scroll-img 30s infinite linear 0s both;
+}
+
+.img-item {
+  width: calc(100vw / 6);
+  margin: 20px;
+  object-fit: fill;
+}
+
+.img-item img {
+  width: 100%;
+  height: 290px;
+  object-fit: fill;
+  padding: 20px;
+  display: block;
+  margin-left: 30px;
+  opacity: 0.7;
+  filter: none;
+}
+
+.img-item img:hover {
+  opacity: 1;
+}

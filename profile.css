@@ -1,0 +1,151 @@
+body {
+    margin: 0;
+    background-color: black;
+    background-image: url("background.png");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center top;
+    background-size: contain;
+    height: 900px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 115%;
+}
+
+.vline {
+    width: 3px;
+    height: 100%;
+    background-color: white;
+    position: fixed;
+    left: 300px;
+}
+
+.vline2 {
+    width: 3px;
+    height: 100%;
+    background-color: white;
+    position: fixed;
+    right: 300px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 60%;
+    position: relative;
+}
+
+.content p {
+    color: rgb(231, 48, 48);
+    background-color: rgb(55, 55, 55);
+    padding: 10px 0 0 20px;
+    font-size: large;
+    display: flex;
+    width: 100%;
+    height: 150px;
+    border-radius: 20px 20px 0 0;
+    margin: 0;
+}
+
+.top img {
+    width: 100%;
+    display: block;
+}
+.icon {
+    width: 70%;
+    display: flex;
+    margin-left: 10%;
+    justify-content: space-between;
+}
+
+.icon img {
+    display: block;
+    width: 90%;
+    height: 90%;
+    border-radius: 50%;
+}
+
+#member {
+    flex-direction: column;
+}
+
+.backimg {
+    display: flex;
+}
+
+@keyframes scroll-img {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-100%);
+    }
+}
+
+.scroll {
+    display: inline;
+    overflow: hidden;
+    height: 500%;
+    position: relative;
+    margin-right: 100px;
+}
+
+.scroll2 {
+    display: inline;
+    overflow: hidden;
+    height: 500%;
+    position: relative;
+    margin-left: 100px;
+}
+
+.imglist {
+    display: block;
+    list-style: none;
+    padding: 0;
+    animation: scroll-img 10s infinite linear 0s both;
+}
+
+.imglist2 {
+    display: block;
+    list-style: none;
+    padding: 0;
+    animation: scroll-img 10s infinite linear reverse;
+}
+
+.img-item {
+    width: calc(100vw/6);
+    object-fit: fill;
+    padding-top: 80px;
+    padding-left: 30px;
+}
+
+.img-item2 {
+    width: calc(100vw/6);
+    object-fit: fill;
+    padding-top: 80px;
+    padding-left: 30px;
+}
+
+.img-item img {
+    width: 80%;
+    height: 290px;
+    object-fit: fill;
+    display: block;
+    filter: none;
+    border-radius: 15%;
+}
+
+.img-item2 img {
+    width: 80%;
+    height: 290px;
+    object-fit: fill;
+    display: block;
+    filter: none;
+    border-radius: 15%;
+}

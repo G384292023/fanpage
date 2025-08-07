@@ -1,0 +1,53 @@
+/* 基本設定 */
+.topslider {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    overflow: hidden;
+  }
+  
+  .teaserimg {
+    position: relative;
+  }
+  
+  #carousel {
+    display: flex;
+    transition: transform 0.5s ease;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  /* スライド内の画像 */
+  #carousel li {
+    min-width: 100%;
+    box-sizing: border-box;
+  }
+  
+  #carousel img {
+    width: 100%;
+    display: block;
+  }
+  
+  /* 矢印ボタン */
+  .arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0,0,0,0.5);
+    border: none;
+    color: white;
+    font-size: 2rem;
+    padding: 10px;
+    cursor: pointer;
+    z-index: 10;
+  }
+  
+  .arrow.left {
+    left: 10px;
+  }
+  
+  .arrow.right {
+    right: 10px;
+  }
